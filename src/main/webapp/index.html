@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INICIO|EAZY LIST </title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    :root {
+      --naranja-pastel: #f4a261;
+      --naranja-claro: #fdd9b5;
+      --beige-fondo: #fef6e4;
+      --texto-oscuro: #4e342e;
+    }
+
+    body {
+      background-color: var(--beige-fondo);
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    header {
+      background-color: var(--naranja-pastel);
+      color: white;
+      padding: 20px 0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+
+    .header-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 0 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+
+    .menu-buttons {
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .menu-buttons a {
+      background-color: var(--naranja-claro);
+      color: var(--texto-oscuro);
+      padding: 8px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background-color 0.3s ease;
+    }
+
+    .menu-buttons a:hover {
+      background-color: #f0c7a0;
+    }
+
+    .dropdown-menu {
+      background-color: var(--naranja-claro);
+      border: none;
+      border-radius: 8px;
+    }
+
+    .dropdown-item:hover {
+      background-color: #f0c7a0;
+      color: var(--texto-oscuro);
+    }
+
+    main {
+      flex: 1;
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    main h2 {
+      color: #e76f51;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .lead {
+      color: #5d4037;
+    }
+
+    .image-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 30px 10%;
+      flex-wrap: wrap;
+    }
+
+    .image-style {
+      width: 100%;
+      max-width: 350px;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 14px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .image-style:hover {
+      transform: scale(1.03);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background-color: var(--naranja-pastel);
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      font-weight: 500;
+      margin-top: auto;
+    }
+
+    @media (max-width: 768px) {
+      .image-row {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .image-style {
+        width: 90%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="header-container">
+      <h1>Gestor de Tareas</h1>
+      <div class="menu-buttons">
+        <a href="inicio">Iniciar Sesion </a>
+        <div class="dropdown">
+          <a class="dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Tareas
+          </a>
+          <ul class="dropdown-menu shadow-sm">
+            <li><a class="dropdown-item" href="buscar">Buscar</a></li>
+            <li><a class="dropdown-item" href="registrar">Registrar</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main>
+    <h2>Bienvenido EAZY-LIST <h2>
+    <p class="lead">Organiza tus días con claridad y equilibrio. Este sistema te ayuda a llevar el control de tus pendientes de forma simple y visual.</p>
+    <p><strong>Registra, clasifica y marca tus tareas sin complicaciones.</strong></p>
+  </main>
+
+  <!-- IMÁGENES DECORATIVAS -->
+  <div class="image-row">
+    <img src="https://cloudfront-us-east-1.images.arcpublishing.com/semana/MXRHZASWVZEBDGYFEKLSAMYWZI.jpg" class="img-fluid image-style" alt="Imagen izquierda">
+    <img src="https://elements-resized.envatousercontent.com/elements-video-cover-images/files/ed7024a5-5067-484b-87a9-7f11ab15cfa8/inline_image_preview.jpg?w=500&cf_fit=cover&q=85&format=auto&s=1d8be310aabfd13d118c64963867eec2f4db81ffb8e99223866b93297731aa4a" class="img-fluid image-style" alt="Imagen centro">
+    <img src="https://media.istockphoto.com/id/1470430048/es/foto/alegre-familia-comunic%C3%A1ndose-en-el-d%C3%ADa-de-primavera-en-el-parque.jpg?s=612x612&w=0&k=20&c=bJcouS8VIauuWo0awOkv58fmgagKnErxG-UxAIyY7RI=" class="img-fluid image-style" alt="Imagen derecha">
+  </div>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    &copy; 2025 Creado por EL MAS GUAPO JLEE.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
